@@ -1,0 +1,32 @@
+.card {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    height: 64vw;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card h3 {
+    display: none;
+}
+
+.card p {
+    display: none;
+}
+
+@media (min-width: 810px) {
+    .card {
+        height: 32vw;
+    }
+}
+
+@media (min-width: 1200px) {
+    .card {
+        height: 25vw;
+    }
+}

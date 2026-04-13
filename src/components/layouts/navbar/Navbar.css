@@ -1,0 +1,51 @@
+header {
+    position: fixed;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 220px;
+    padding: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    border-radius: 5px;
+
+    color: #ffffff;
+    z-index: 50;
+}
+
+.logo {
+    display: flex;
+    margin-left: 12px;
+    letter-spacing: -.5px;
+    font-size: small;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    display: none;
+}
+
+.ham-bugger {
+    width: 35px;
+    height: 35px;
+    background-color: rgba(0, 0, 0, 0.368);
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.ham-bugger .line {
+    width: 18px;
+    height: 1px;
+    background-color: #a0a0a0;
+}

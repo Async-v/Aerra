@@ -1,0 +1,27 @@
+main{
+    width: 100%;
+    padding: 6px 0;
+    background-color: black;
+    color: white;
+}
+
+.wrapper {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+    background-color: transparent;
+}
+
+
+@media (min-width: 810px) {
+    .wrapper {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (min-width: 1200px) {
+    .wrapper {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
