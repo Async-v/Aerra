@@ -4,35 +4,59 @@ import "../footer/Footer.css"
 const Footer = () => {
     return (
         <footer>
-            <div class="info">
-                <div class="footer-left">
-                    <div class="pic-name-info">
-                            <img src="https://images.unsplash.com/photo-1775162240286-10a9d729f84c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxM3x8fGVufDB8fHx8fA%3D%3D" alt="" />
-                            <p>AMORA SORIS</p>
-                            <p class="occupied">PHOTOGRAPHER</p>
-                    </div>
-                    <div class="desc-social">
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus explicabo rem quas maiores.
-                            Consequuntur deleniti iusto perspiciatis natus. Quam, fugit.</p>
-                        <div class="social">
-                            <span>f</span>
-                            <span>X</span>
-                            <span>i</span>
+            <div className="info">
+                <div className="footer-left">
+
+
+                    <div class="profile">
+                        <img src="https://images.unsplash.com/photo-1775162240286-10a9d729f84c?w=600" alt="profile" />
+                        <div>
+                            <h4>AMORA SORIS</h4>
+                            <p className='info-hidden'>PHOTOGRAPHER</p>
                         </div>
                     </div>
-                    <div class="contact-btn">
-                        WORK WITH ME
+
+                    <div class="content info-hidden">
+                        <p>
+                            I create clean, timeless photography and video that tell stories through
+                            light and motion.
+                        </p>
                     </div>
+
+                    <button class="btn info-hidden">WORK WITH ME</button>
                 </div>
+
+
                 <div class="footer-right">
-                    <div class="social">
-                        <i class="ri-facebook-line"></i>
-                        <i class="ri-bluesky-line"></i>
-                        <i class="ri-instagram-line"></i>
-                    </div>
+                    <i class="ri-facebook-line"></i>
+                    <i class="ri-bluesky-line"></i>
+                    <i class="ri-instagram-line"></i>
                 </div>
             </div>
+
+
+
             <div class="menu">
+                <div class="choose">
+                    <p>SELECTED WORK</p>
+                    <i class="ri-arrow-up-s-fill"></i>
+                </div>
+
+                <div class="dropdown">
+                    <p>ALL</p>
+                    <p>GREEN</p>
+                    <p>YELLOW</p>
+                    <p>ORANGE</p>
+                    <p>RED</p>
+                    <p>GRAY</p>
+                    <p>BLUE</p>
+                    <p>PURPLE</p>
+                </div>
+            </div>
+
+
+
+            {/* <div class="menu">
                 <div class="choose">
                     <p>SELECTED WORK</p>
                     <i class="ri-arrow-up-s-fill"></i>
@@ -43,7 +67,7 @@ const Footer = () => {
                     <a href="#">contact</a>
                     <a href="#">utility pages</a>
                 </div>
-            </div>
+            </div> */}
         </footer>
     )
 }

@@ -7,7 +7,7 @@ footer {
 
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-end;
 
     color: white;
     z-index: 50;
@@ -15,45 +15,108 @@ footer {
 
 .info {
     display: flex;
-    align-items: center;
-    justify-content: center;
+    align-items: flex-end;
+    justify-content: flex-start;
     gap: 5px;
     position: relative;
 }
 
-.footer-left .pic-name-info {
+.footer-left {
     background: rgba(0, 0, 0, 0.4);
     backdrop-filter: blur(10px);
     border-radius: 5px;
     cursor: pointer;
 
-    width: fit-content;
-    padding: 4px;
+    width: 45%;
+    padding: 5px;
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.profile {
+    display: flex;
+    justify-content: center;
     align-items: center;
     gap: 8px;
 }
 
-.pic-name-info img {
+.content {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 12px;
+    border-radius: 4px;
+}
+
+.content p {
+    font-size: 13.5px;
+    line-height: 1.5;
+    padding: 2px 8px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 4px;
+    border: none;
+
+    background: rgba(0, 0, 0, 0.177);
+    color: #fff;
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: rgb(0, 0, 0)
+}
+
+
+
+.footer-left {
+    width: fit-content;
+}
+
+.profile img {
     width: 35px;
     height: 35px;
     object-fit: cover;
     border-radius: 4px;
 }
 
-.pic-name-info p {
+.profile h4 {
+    white-space: nowrap;
     margin-right: 12px;
     font-size: small
 }
 
-.pic-name-info .occupied {
+.info-hidden {
     display: none;
 }
 
-.footer-left .desc-social,
-.contact-btn {
-    display: none;
+
+.footer-left:hover {
+    width: 45%;
+
+    .profile img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .profile p {
+        font-size: 11px;
+        opacity: 0.5;
+        letter-spacing: .6px;
+        margin: 0;
+    }
+
+    .info-hidden {
+        display: block;
+    }
 }
 
 .footer-right {
@@ -61,9 +124,7 @@ footer {
     background: rgba(0, 0, 0, 0.4);
     backdrop-filter: blur(10px);
     border-radius: 5px;
-}
 
-.footer-right .social {
     color: #a0a0a0;
     display: flex;
     justify-content: center;
@@ -73,6 +134,126 @@ footer {
 
 
 
+.menu {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    flex-direction: column-reverse;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    border-radius: 5px;
+}
+
+/* Bottom trigger bar */
+.choose {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 14px 15px;
+
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    width: fit-content;
+    padding: 14px 15px;
+
+    border-radius: 12px;
+    backdrop-filter: blur(12px);
+
+    color: #aaa;
+    font-size: 12px;
+    letter-spacing: 1px; */
+}
+
+.choose p {
+    white-space: nowrap;
+    letter-spacing: .5px;
+    color: #a0a0a0;
+    font-size: 12px;
+}
+.choose i {
+    color: #c8c8c8;
+}
+
+/* Dropdown container */
+.dropdown {
+    
+    padding: 4px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+}
+
+.dropdown{
+    display: none;
+}
+
+/* Text items */
+.dropdown p {
+    color: #fff;
+    font-size: 14px;
+    width: 100%;
+    padding: 12px;
+    border-radius: 4px;
+
+
+    width: 100%;
+    padding: 12px;
+    border-radius: 4px;
+    border: none;
+
+    
+    color: #fff;
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.dropdown p:hover {
+    background: rgba(0, 0, 0, 0.4);
+    color: #ddd;
+}
+
+/* Show dropdown (hover) */
+.menu:hover {
+
+    .choose{
+        padding: 10px 15px;
+        gap: 60px;
+    }
+    .choose i {
+        transform: rotate(-90deg);
+    }
+
+    .dropdown{
+        display: block;
+    }
+    
+
+
+}
+
+
+
+
+
+
+/* 
 .menu {
     position: absolute;
     left: 50%;
@@ -104,13 +285,14 @@ footer {
 
 .menu .links {
     display: none;
-}
+} */
 
 
 
 @media (max-width: 810px) {
     footer {
         justify-content: center;
+        bottom: 55px;
     }
 
     .menu {
